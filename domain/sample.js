@@ -1,0 +1,1 @@
+export const sample = () => ({ version: 1, text: 'ARC TYPE / ARC TYPE / ARC TYPE', curve: [[[35, 150], [110, 6], [210, 8], [293, 108]], [[293, 108], [390, 224], [509, 210], [628, 61]]], fontSize: 29, tracking: 3, margin: 17, blocks: [[156, 213], [351, 397]], offset: 0 });
