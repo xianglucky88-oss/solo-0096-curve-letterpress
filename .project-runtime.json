@@ -46,6 +46,14 @@
     {
       "workflow_id": "svg",
       "command": "node tools/check.js svg"
+    },
+    {
+      "workflow_id": "tactile",
+      "command": "node tools/check.js tactile"
+    },
+    {
+      "workflow_id": "review",
+      "command": "node tools/check.js review"
     }
   ]
 }

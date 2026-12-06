@@ -1,5 +1,6 @@
 import { finite, sequence, revision, requireThat } from './guard.js';
 import { glyph } from './alphabet.js';
+import { tactileOrder } from './tactile.js';
 export function input(raw) {
     revision(raw);
     requireThat(typeof raw.text === 'string' && raw.text.trim() && [...raw.text].length <= 180, '输入 1–180 个可排字符。');
@@ -10,5 +11,5 @@ export function input(raw) {
     requireThat(curves.every((c, i) => !i || c[0].every((v, j) => v === curves[i - 1][3][j])), '各曲线段须首尾相接。');
     const blocks = sequence(raw.blocks, 0, 30, '禁排区间').map(p => pairs(p, 0, 24000, '区间'));
     requireThat(blocks.every(([a, b]) => a < b), '禁排区间的结束须晚于起点。');
-    return { chars, curves, blocks, size: finite(raw.fontSize, 4, 160, '字高'), tracking: finite(raw.tracking, 0, 30, '字距'), margin: finite(raw.margin, 0, 400, '护边'), offset: finite(raw.offset, -100, 100, '基线偏移') };
+    return { chars, curves, blocks, size: finite(raw.fontSize, 4, 160, '字高'), tracking: finite(raw.tracking, 0, 30, '字距'), margin: finite(raw.margin, 0, 400, '护边'), offset: finite(raw.offset, -100, 100, '基线偏移'), tactile: raw.tactile == null ? null : tactileOrder(raw.tactile, chars) };
 }

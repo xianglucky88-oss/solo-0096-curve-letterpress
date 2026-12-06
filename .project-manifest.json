@@ -51,6 +51,10 @@
       "file": "domain/pipeline.js"
     },
     {
+      "id": "domain/plate",
+      "file": "domain/plate.js"
+    },
+    {
       "id": "domain/product",
       "file": "domain/product.js"
     },
@@ -69,6 +73,10 @@
     {
       "id": "domain/svg",
       "file": "domain/svg.js"
+    },
+    {
+      "id": "domain/tactile",
+      "file": "domain/tactile.js"
     },
     {
       "id": "domain/vector",
@@ -97,6 +105,10 @@
     {
       "id": "tools/serve",
       "file": "tools/serve.js"
+    },
+    {
+      "id": "tools/tactile-accept",
+      "file": "tools/tactile-accept.js"
     },
     {
       "id": "tools/usage-check",
@@ -335,6 +347,41 @@
         "domain/format",
         "domain/views"
       ]
+    },
+    {
+      "id": "tactile",
+      "name": "触读副牌",
+      "entry": "浏览器工作流“触读副牌”",
+      "steps": [
+        "附触读工单",
+        "签整册",
+        "看同板面 SVG"
+      ],
+      "success": "最优整册与可核笔宽、半径、净空同板呈现",
+      "failure": "无解保留原稿，区分装不下与装下却读不准",
+      "verification": "node tools/check.js tactile",
+      "module_ids": [
+        "domain/tactile",
+        "domain/plate",
+        "domain/pipeline",
+        "domain/views"
+      ]
+    },
+    {
+      "id": "review",
+      "name": "安装复核",
+      "entry": "浏览器工作流“安装复核”",
+      "steps": [
+        "按已签整册读实测点号"
+      ],
+      "success": "逐格报正确、错字或不可读",
+      "failure": "整册未签则复核中止，不凭原稿猜",
+      "verification": "node tools/check.js review",
+      "module_ids": [
+        "domain/tactile",
+        "domain/plate",
+        "domain/views"
+      ]
     }
   ],
   "complexity": {
@@ -348,7 +395,9 @@
       "溢出报告",
       "单字定位",
       "布局诊样",
-      "SVG 清稿"
+      "SVG 清稿",
+      "触读副牌",
+      "安装复核"
     ]
   }
 }
