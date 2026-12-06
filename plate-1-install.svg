@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="200mm" viewBox="-20 -20 40 40" role="img" aria-label="第一片装机坐标 SVG：含第 1 个弯曲 I，弧域 32 经 0 至 12；装机原点为圆心，朝向 0 度，坐标同图纸。" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+  <title>环形导览牌装机稿 · 第一片（弧 32→12，跨原接点）</title>
+  <desc>第一片装机坐标 SVG：含第 1 个弯曲 I，弧域 32 经 0 至 12；装机原点为圆心，朝向 0 度，坐标同图纸。</desc>
+  <metadata>{
+  &quot;deliverable&quot;: &quot;ring guide two-plate installation SVG - plate 1&quot;,
+  &quot;order&quot;: {
+    &quot;circumference&quot;: 40,
+    &quot;direction&quot;: &quot;CCW&quot;,
+    &quot;originArc&quot;: 0,
+    &quot;originCartesian&quot;: [
+      6.366197723675814,
+      0
+    ]
+  },
+  &quot;text&quot;: {
+    &quot;content&quot;: &quot;IIIII&quot;,
+    &quot;retainedPrefix&quot;: &quot;IIII&quot;,
+    &quot;glyph&quot;: &quot;I&quot;,
+    &quot;fontSize&quot;: 10,
+    &quot;glyphAdvanceArc&quot;: 4,
+    &quot;baselineNormalOffset&quot;: 0
+  },
+  &quot;spacing&quot;: {
+    &quot;minGap&quot;: 2,
+    &quot;maxGap&quot;: 13,
+    &quot;tailHeadMax&quot;: null,
+    &quot;tailHeadMin&quot;: 2
+  },
+  &quot;forbidden&quot;: {
+    &quot;openArcInterval&quot;: [
+      2,
+      15
+    ],
+    &quot;endpointsMayTouch&quot;: true
+  },
+  &quot;selection&quot;: {
+    &quot;selectedPrefixLength&quot;: 4,
+    &quot;unwrappedStarts&quot;: [
+      38,
+      55,
+      61,
+      67
+    ],
+    &quot;moduloStarts&quot;: [
+      38,
+      15,
+      21,
+      27
+    ],
+    &quot;interCharacterGaps&quot;: [
+      13,
+      2,
+      2
+    ],
+    &quot;tailToHeadGap&quot;: 7,
+    &quot;firstCandidate34Rejected&quot;: {
+      &quot;firstStart&quot;: 34,
+      &quot;earliestBlockJumpStart&quot;: 55,
+      &quot;gapAcrossBlock&quot;: 17,
+      &quot;maxAllowedGap&quot;: 13,
+      &quot;valid&quot;: false
+    }
+  },
+  &quot;plate&quot;: {
+    &quot;id&quot;: &quot;P1&quot;,
+    &quot;workOrderOrder&quot;: 1,
+    &quot;containsArc&quot;: &quot;32 -&gt; 12 through 0&quot;,
+    &quot;unwrappedDomain&quot;: [
+      32,
+      52
+    ],
+    &quot;characters&quot;: [
+      {
+        &quot;index&quot;: 1,
+        &quot;start&quot;: 38,
+        &quot;interval&quot;: [
+          38,
+          42
+        ]
+      }
+    ]
+  },
+  &quot;installation&quot;: {
+    &quot;origin&quot;: [
+      0,
+      0
+    ],
+    &quot;originRole&quot;: &quot;circle center / installation datum&quot;,
+    &quot;orientationDegrees&quot;: 0,
+    &quot;transform&quot;: &quot;identity&quot;,
+    &quot;rotationCenter&quot;: [
+      0,
+      0
+    ],
+    &quot;deviceCoordinates&quot;: &quot;same as drawing&quot;
+  },
+  &quot;commonBoundaries&quot;: [
+    {
+      &quot;arc&quot;: 32,
+      &quot;point&quot;: [
+        1.9672632861669308,
+        -6.054613829125257
+      ]
+    },
+    {
+      &quot;arc&quot;: 12,
+      &quot;point&quot;: [
+        -1.9672632861669317,
+        6.054613829125257
+      ]
+    }
+  ],
+  &quot;ringJunctions&quot;: [
+    [
+      1.9672632861669308,
+      -6.054613829125257
+    ],
+    [
+      -1.9672632861669317,
+      6.054613829125257
+    ]
+  ],
+  &quot;inkBandHalfWidth&quot;: 0.01,
+  &quot;collision&quot;: {
+    &quot;inkHalfWidth&quot;: 0.01,
+    &quot;minimumPenToCommonBoundarySegment&quot;: 0.9989722332485342,
+    &quot;nearest&quot;: {
+      &quot;point&quot;: [
+        0.9958927352435643,
+        -6.287819265597907
+      ],
+      &quot;boundaryArc&quot;: 32
+    },
+    &quot;passesInkBand&quot;: true,
+    &quot;clampWindow&quot;: null
+  },
+  &quot;clampWindow&quot;: null,
+  &quot;reassembly&quot;: &quot;Overlay P1 and P2 in the same viewBox/coordinate frame; no transform is needed for the main order.&quot;
+}</metadata>
+  <defs>
+    <marker id="arrowhead" markerUnits="userSpaceOnUse" markerWidth="1.1" markerHeight="1.1" refX="0.95" refY="0.5" orient="auto">
+      <path d="M 0 0 L 1.05 0.5 L 0 1 Z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="-20" y="-20" width="40" height="40" fill="#ffffff"/>
+  <g id="plate-contour" data-role="plate-contour" data-domain-arc="32..52" data-note="typographic envelope from baseline radius R to cap radius R+H; no extra board margin was specified">
+    <path d="M 1.967263 -6.054614 A 6.366198 6.366198 0 0 1 -1.967263 6.054614 L -5.057433 15.565179 A 16.366198 16.366198 0 0 0 5.057433 -15.565179 Z" fill="#f6f1e7" fill-opacity="0.82" stroke="#756a58" stroke-width="0.075" stroke-linejoin="round"/>
+  </g>
+  <g id="b-boundary-1-arc-32" data-role="common-boundary" data-boundary-arc="32.000000">
+    <path data-role="ink-band" data-half-width="0.01" d="M 1.967263 -6.054614 L 5.057433 -15.565179" fill="none" stroke="#d62728" stroke-opacity="0.20" stroke-width="0.020000" stroke-linecap="butt"/>
+    <path data-role="boundary-center" d="M 1.967263 -6.054614 L 5.057433 -15.565179" fill="none" stroke="#8b0000" stroke-width="0.012" stroke-dasharray="0.22 0.16"/>
+    <circle data-role="ring-junction" data-arc="32.000000" cx="1.967263" cy="-6.054614" r="0.17" fill="#ffffff" stroke="#1f4e79" stroke-width="0.055"/>
+    <text x="2.247263" y="-6.334614" font-size="0.62" fill="#1f4e79">J@32</text>
+  </g>
+  <g id="b-boundary-2-arc-12" data-role="common-boundary" data-boundary-arc="12.000000">
+    <path data-role="ink-band" data-half-width="0.01" d="M -1.967263 6.054614 L -5.057433 15.565179" fill="none" stroke="#d62728" stroke-opacity="0.20" stroke-width="0.020000" stroke-linecap="butt"/>
+    <path data-role="boundary-center" d="M -1.967263 6.054614 L -5.057433 15.565179" fill="none" stroke="#8b0000" stroke-width="0.012" stroke-dasharray="0.22 0.16"/>
+    <circle data-role="ring-junction" data-arc="12.000000" cx="-1.967263" cy="6.054614" r="0.17" fill="#ffffff" stroke="#1f4e79" stroke-width="0.055"/>
+    <text x="-1.687263" y="5.774614" font-size="0.62" fill="#1f4e79">J@12</text>
+  </g>
+  <g id="installation-datum" data-role="installation-origin" data-origin="0.000000,0.000000" data-orientation-deg="0">
+    <circle cx="0.000000" cy="0.000000" r="0.30" fill="none" stroke="#222222" stroke-width="0.05"/>
+    <path d="M -0.750000 0.000000 H 0.750000 M 0.000000 -0.750000 V 0.750000" stroke="#222222" stroke-width="0.04"/>
+    <path d="M 0.000000 0.000000 L 2.500000 0.000000" stroke="#222222" stroke-width="0.045" marker-end="url(#arrowhead)"/>
+    <text x="0.380000" y="-0.420000" font-size="0.78" fill="#222222">O</text>
+    <text x="2.620000" y="0.220000" font-size="0.55" fill="#222222">+X / s=0</text>
+    <title>O · installation origin</title>
+  </g>
+  <g id="pen-strokes" fill="none" stroke="#111111" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round">
+  <g id="pen-character-1" data-role="bent-pen" data-char="I" data-unwrapped-start="38">
+    <path id="pen-1-I-line-1" data-char="I" data-index="1" data-start="38" data-line="1" data-bent="horizontal-cap-to-arc" d="M 15.565179 -5.057433 A 16.366198 16.366198 0 0 1 15.565179 5.057433"/>
+    <path id="pen-1-I-line-2" data-char="I" data-index="1" data-start="38" data-line="2" data-bent="vertical-radial-stroke" d="M 16.366198 0.000000 L 6.366198 0.000000"/>
+    <path id="pen-1-I-line-3" data-char="I" data-index="1" data-start="38" data-line="3" data-bent="horizontal-cap-to-arc" d="M 6.054614 -1.967263 A 6.366198 6.366198 0 0 1 6.054614 1.967263"/>
+  </g>
+  </g>
+
+  <g id="plate-label" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+    <text x="-19.2" y="-18.55" font-size="1.05" font-weight="700" fill="#222222">P1 · 第一片 · arc 32 → 12 (crosses s=0)</text>
+    <text x="-19.2" y="-17.35" font-size="0.68" fill="#555555">install origin O=(0,0); orientation 0°; identity device frame</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="200mm" viewBox="-20 -20 40 40" role="img" aria-label="四个实际弯曲 I 笔道的环形校样，与两片装机 SVG 逆变换后一一重合。" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+  <title>环形校样 · IIIII · 四字展开稿</title>
+  <desc>四个实际弯曲 I 笔道的环形校样，与两片装机 SVG 逆变换后一一重合。</desc>
+  <metadata>{
+  &quot;kind&quot;: &quot;ring-proof&quot;,
+  &quot;circumference&quot;: 40,
+  &quot;radius&quot;: 6.366197723675814,
+  &quot;starts&quot;: [
+    38,
+    55,
+    61,
+    67
+  ]
+}</metadata>
+  <defs>
+    <marker id="arrowhead" markerUnits="userSpaceOnUse" markerWidth="1.1" markerHeight="1.1" refX="0.95" refY="0.5" orient="auto">
+      <path d="M 0 0 L 1.05 0.5 L 0 1 Z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="-20" y="-20" width="40" height="40" fill="#ffffff"/>
+  <g id="ring-proof-guides">
+  <circle id="centerline-rail" data-role="centerline" cx="0" cy="0" r="6.366198" fill="none" stroke="#9aa0a6" stroke-width="0.075" stroke-dasharray="0.42 0.30"/>
+  <path id="forbidden-interval-2-to-15" data-role="forbidden-arc" d="M 6.054614 1.967263 A 6.366198 6.366198 0 0 1 -4.501582 4.501582" fill="none" stroke="#e08a1e" stroke-width="0.34" stroke-opacity="0.48" stroke-linecap="butt"/>
+  <path data-role="split-boundary" d="M -1.967263 6.054614 L -5.057433 15.565179" stroke="#8b0000" stroke-width="0.025" fill="none"/>
+<path data-role="split-boundary" d="M 1.967263 -6.054614 L 5.057433 -15.565179" stroke="#8b0000" stroke-width="0.025" fill="none"/>
+  </g>
+  <g id="ring-proof-pens" fill="none" stroke="#111111" stroke-width="0.16" stroke-linecap="round" stroke-linejoin="round">
+  <g id="proof-char-1" data-start="38">
+    <path id="proof-1-I-line-1" data-char="I" data-index="1" data-start="38" data-line="1" data-bent="horizontal-cap-to-arc" d="M 15.565179 -5.057433 A 16.366198 16.366198 0 0 1 15.565179 5.057433"/>
+    <path id="proof-1-I-line-2" data-char="I" data-index="1" data-start="38" data-line="2" data-bent="vertical-radial-stroke" d="M 16.366198 0.000000 L 6.366198 0.000000"/>
+    <path id="proof-1-I-line-3" data-char="I" data-index="1" data-start="38" data-line="3" data-bent="horizontal-cap-to-arc" d="M 6.054614 -1.967263 A 6.366198 6.366198 0 0 1 6.054614 1.967263"/>
+  </g>
+  <g id="proof-char-2" data-start="55">
+    <path id="proof-2-I-line-1" data-char="I" data-index="1" data-start="55" data-line="1" data-bent="horizontal-cap-to-arc" d="M -11.572649 11.572649 A 16.366198 16.366198 0 0 1 -16.164703 2.560237"/>
+    <path id="proof-2-I-line-2" data-char="I" data-index="1" data-start="55" data-line="2" data-bent="vertical-radial-stroke" d="M -14.582389 7.430098 L -5.672324 2.890193"/>
+    <path id="proof-2-I-line-3" data-char="I" data-index="1" data-start="55" data-line="3" data-bent="horizontal-cap-to-arc" d="M -4.501582 4.501582 A 6.366198 6.366198 0 0 1 -6.287819 0.995893"/>
+  </g>
+  <g id="proof-char-3" data-start="61">
+    <path id="proof-3-I-line-1" data-char="I" data-index="1" data-start="61" data-line="1" data-bent="horizontal-cap-to-arc" d="M -16.164703 -2.560237 A 16.366198 16.366198 0 0 1 -11.572649 -11.572649"/>
+    <path id="proof-3-I-line-2" data-char="I" data-index="1" data-start="61" data-line="2" data-bent="vertical-radial-stroke" d="M -14.582389 -7.430098 L -5.672324 -2.890193"/>
+    <path id="proof-3-I-line-3" data-char="I" data-index="1" data-start="61" data-line="3" data-bent="horizontal-cap-to-arc" d="M -6.287819 -0.995893 A 6.366198 6.366198 0 0 1 -4.501582 -4.501582"/>
+  </g>
+  <g id="proof-char-4" data-start="67">
+    <path id="proof-4-I-line-1" data-char="I" data-index="1" data-start="67" data-line="1" data-bent="horizontal-cap-to-arc" d="M -7.430098 -14.582389 A 16.366198 16.366198 0 0 1 2.560237 -16.164703"/>
+    <path id="proof-4-I-line-2" data-char="I" data-index="1" data-start="67" data-line="2" data-bent="vertical-radial-stroke" d="M -2.560237 -16.164703 L -0.995893 -6.287819"/>
+    <path id="proof-4-I-line-3" data-char="I" data-index="1" data-start="67" data-line="3" data-bent="horizontal-cap-to-arc" d="M -2.890193 -5.672324 A 6.366198 6.366198 0 0 1 0.995893 -6.287819"/>
+  </g>
+  </g>
+  <g id="start-markers">
+<circle cx="6.054614" cy="-1.967263" r="0.13" fill="#1f4e79"/>
+    <text x="6.274614" y="-2.187263" font-size="0.58" fill="#1f4e79">1:38</text>
+<circle cx="-4.501582" cy="4.501582" r="0.13" fill="#1f4e79"/>
+    <text x="-4.281582" y="4.281582" font-size="0.58" fill="#1f4e79">2:55</text>
+<circle cx="-6.287819" cy="-0.995893" r="0.13" fill="#1f4e79"/>
+    <text x="-6.067819" y="-1.215893" font-size="0.58" fill="#1f4e79">3:61</text>
+<circle cx="-2.890193" cy="-5.672324" r="0.13" fill="#1f4e79"/>
+    <text x="-2.670193" y="-5.892324" font-size="0.58" fill="#1f4e79">4:67</text>
+  </g>
+  <text x="-19.2" y="-18.55" font-size="1.05" font-weight="700">环形校样：C=40，CCW，原接点 +X；展开起排 38, 55, 61, 67</text>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "splitBounds": [
+    0,
+    20
+  ],
+  "inkHalfWidth": 0.01,
+  "halfTurn": {
+    "centerSourceArc": 27,
+    "sourceBaselinePoint": [
+      -2.890193286012349,
+      -5.672323706068286
+    ],
+    "deviceClampCenter": [
+      2.890193286012349,
+      5.672323706068286
+    ],
+    "side": 0.02
+  },
+  "originalFourDraft": {
+    "starts": [
+      38,
+      55,
+      61,
+      67
+    ],
+    "g1IntervalModulo": [
+      [
+        38,
+        40
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "crossesBoundaryArc0": true,
+    "clampContactsTransformedG4Baseline": true,
+    "clampHitSampleCount": 1,
+    "submittableForSplit0_20": false
+  }
+}

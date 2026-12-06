@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-12-06T07:13:14.095Z",
+  "primaryDeliverables": [
+    "/workspace/ring-output/plate-1-install.svg",
+    "/workspace/ring-output/plate-2-install.svg"
+  ],
+  "radius": 6.366197723675814,
+  "mainCheck": {
+    "layout": {
+      "selectedPrefixLength": 4,
+      "unwrappedStarts": [
+        38,
+        55,
+        61,
+        67
+      ],
+      "moduloStarts": [
+        38,
+        15,
+        21,
+        27
+      ],
+      "interCharacterGaps": [
+        13,
+        2,
+        2
+      ],
+      "tailToHeadGap": 7,
+      "firstCandidate34Rejected": {
+        "firstStart": 34,
+        "earliestBlockJumpStart": 55,
+        "gapAcrossBlock": 17,
+        "maxAllowedGap": 13,
+        "valid": false
+      }
+    },
+    "collision": {
+      "inkHalfWidth": 0.01,
+      "minimumPenToCommonBoundarySegment": 0.9989722332485342,
+      "nearest": {
+        "point": [
+          0.9958927352435643,
+          -6.287819265597907
+        ],
+        "boundaryArc": 32
+      },
+      "passesInkBand": true,
+      "clampWindow": null
+    }
+  },
+  "alternateOrder": {
+    "splitBounds": [
+      0,
+      20
+    ],
+    "inkHalfWidth": 0.01,
+    "halfTurn": {
+      "centerSourceArc": 27,
+      "sourceBaselinePoint": [
+        -2.890193286012349,
+        -5.672323706068286
+      ],
+      "deviceClampCenter": [
+        2.890193286012349,
+        5.672323706068286
+      ],
+      "side": 0.02
+    },
+    "originalFourDraft": {
+      "starts": [
+        38,
+        55,
+        61,
+        67
+      ],
+      "g1IntervalModulo": [
+        [
+          38,
+          40
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "crossesBoundaryArc0": true,
+      "clampContactsTransformedG4Baseline": true,
+      "clampHitSampleCount": 1,
+      "submittableForSplit0_20": false
+    }
+  },
+  "files": {
+    "plate1": "plate-1-install.svg",
+    "plate2": "plate-2-install.svg",
+    "proof": "ring-proof.svg",
+    "alternateControl": [
+      "alternate-split-0-20/plate-1-arc-20-40-identity-control.svg",
+      "alternate-split-0-20/plate-2-arc-0-20-half-turn-clamp-control.svg"
+    ]
+  }
+}
