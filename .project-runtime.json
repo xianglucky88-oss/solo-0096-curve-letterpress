@@ -46,6 +46,10 @@
     {
       "workflow_id": "svg",
       "command": "node tools/check.js svg"
+    },
+    {
+      "workflow_id": "relock",
+      "command": "node tools/check.js relock"
     }
   ]
 }

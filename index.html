@@ -1,8 +1,8 @@
 <!doctype html>
  <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>循弧排字台</title><link rel="stylesheet" href="./screen.css"></head>
  <body><header><h1>循弧排字台</h1><p>把单线字形排入曲线的可用弧段，确认留空后导出矢量清稿。</p></header><main>
- <section id="controls" aria-label="操作"><div id="work-actions"></div><label>打开素材 <input id="source-file" type="file" accept=".json,application/json"></label><button id="reset" type="button">载入示例</button></section>
+ <section id="controls" aria-label="操作"><div id="work-actions"></div><label>打开素材 <input id="source-file" type="file" accept=".json,application/json"></label><button id="reset" type="button">载入示例</button><button id="load-relock-acceptance" type="button">载入折返锁孔验收</button><button id="load-relock-blocked" type="button">载入加禁排复诊</button></section>
  <nav id="workflows" aria-label="工作流"></nav>
- <p id="notice" role="status"></p><section id="workspace"><div id="proof"></div><aside><h2 id="view-title"></h2><div id="metrics"></div><p id="description"></p><section id="exports" aria-label="下载"></section></aside></section><div id="records"></div>
+ <p id="notice" role="status"></p><section id="workspace"><div id="proof"></div><aside><h2 id="view-title"></h2><div id="metrics"></div><p id="description"></p><section id="exports" aria-label="下载"></section></aside></section><div id="records"></div><section id="approved-drafts" aria-label="已获批清稿"></section>
  <details><summary>素材 JSON</summary><label for="source-text">编辑素材后应用，同一份素材可切换不同工作流审阅。</label><textarea id="source-text" rows="9" spellcheck="false"></textarea><button id="apply" type="button">应用素材</button></details>
  </main><script type="module" src="./ui/app.js"></script></body></html>

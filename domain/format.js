@@ -3,5 +3,6 @@ export function jsonFile(name, data, label = '下载 JSON') {
     return { name: `${name}.json`, body: JSON.stringify(data, null, 2), type: 'application/json', label };
 }
 export function svgFile(name, source, label = '下载 SVG') {
-    return { name: `${name}.svg`, body: source, type: 'image/svg+xml', label };
+    const fileName = name.endsWith('.svg') ? name : `${name}.svg`;
+    return { name: fileName, body: source, type: 'image/svg+xml', label };
 }

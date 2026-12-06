@@ -153,6 +153,46 @@
     {
       "id": "ui/session",
       "file": "ui/session.js"
+    },
+    {
+      "id": "domain/lock-spec",
+      "file": "domain/lock-spec.js"
+    },
+    {
+      "id": "domain/relock",
+      "file": "domain/relock.js"
+    },
+    {
+      "id": "domain/relock-proof",
+      "file": "domain/relock-proof.js"
+    },
+    {
+      "id": "domain/relock-sample",
+      "file": "domain/relock-sample.js"
+    },
+    {
+      "id": "domain/approval",
+      "file": "domain/approval.js"
+    },
+    {
+      "id": "ui/approval-store",
+      "file": "ui/approval-store.js"
+    },
+    {
+      "id": "ui/approval-actions",
+      "file": "ui/approval-actions.js"
+    },
+    {
+      "id": "ui/approval-controls",
+      "file": "ui/approval-controls.js"
+    },
+    {
+      "id": "ui/approvals-panel",
+      "file": "ui/approvals-panel.js"
+    },
+    {
+      "id": "tools/relock-check",
+      "file": "tools/relock-check.js"
     }
   ],
   "workflows": [
@@ -335,6 +375,31 @@
         "domain/format",
         "domain/views"
       ]
+    },
+    {
+      "id": "relock",
+      "name": "改中心线锁孔",
+      "entry": "浏览器工作流“改线锁孔”或“载入折返锁孔验收”",
+      "steps": [
+        "登记原序号与图纸坐标锁点",
+        "枚举同坐标在折返新线上的不同弧长",
+        "按中点对孔并求解双销中心距范围",
+        "确认可行诊样并持久化获批清稿",
+        "修改禁排后旧诊样失效，重开仍可下载历史获批稿"
+      ],
+      "success": "折返 III 的首/末字中点分别落在弧长 46/64，中间字最早 52；加禁排 44–48 后诊断为双销不合且旧稿不能再确认",
+      "failure": "区分孔位不能吸附与能排字但双销不合；无解时不提供当前候选清稿",
+      "verification": "node tools/check.js relock",
+      "module_ids": [
+        "domain/input",
+        "domain/lock-spec",
+        "domain/relock",
+        "domain/relock-proof",
+        "domain/approval",
+        "ui/session",
+        "ui/approval-controls",
+        "ui/approvals-panel"
+      ]
     }
   ],
   "complexity": {
@@ -348,7 +413,8 @@
       "溢出报告",
       "单字定位",
       "布局诊样",
-      "SVG 清稿"
+      "SVG 清稿",
+      "锁孔改线与双销字模"
     ]
   }
 }
