@@ -21,3 +21,15 @@ npm start
 - `domain/` 负责领域运算和领域结果，`ui/` 负责页面交互及展示，`tools/` 用于构建、本地静态服务和生产工作流检查。
 
 `npm run check` 使用仓库自带素材运行全部工作流。独立测试套件留待后续维护。单项检查命令和输入边界见 [PROJECT_SPEC.md](PROJECT_SPEC.md)。
+
+## 挡水条排水切口台
+
+在定稿单线挡水条上求解排水切口：只准在候选处切口，移除笔道开区间（端点保留），按试水单核对每个注水点的通畅下游，至多十二缺口取合规最小总代价，并区分无出路、开通漏向禁区与切出无固定点余条三类无解。
+
+```sh
+npm run build
+npm run drain:test
+npm start
+```
+
+构建后打开 `http://127.0.0.1:4173/drain.html`。排水素材为 `version: 1` 的 JSON，含 `strips`（分条笔道折线）、`fixings`（材料固定点）、`gaps`（候选缺口：条/笔道号、原笔道起止、代价）与 `trial`（注水点、出板口、禁水槽位、有坐标的定向试水槽）。领域代码在 `domain/drain/`，验收脚本在 `drain-tests/acceptance.js`，覆盖字高 20 的 O 的全部核对场景。普通排字清稿（首页 `index.html`）保持不变。
