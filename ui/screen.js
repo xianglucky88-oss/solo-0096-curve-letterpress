@@ -6,6 +6,7 @@ import { exportsPanel } from './exports.js';
 export function draw(product, state, select) {
     const view = product.views.find(item => item.id === state.view);
     const result = view.read(state.result, state.options);
+    state.viewResult = result;
     navigation(product.views, view.id, select);
     document.querySelector('#view-title').textContent = view.label;
     document.querySelector('#notice').textContent = state.message;

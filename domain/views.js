@@ -1,6 +1,7 @@
 import { proof } from './proof.js';
 import { hit } from './hit.js';
 import { number, svgFile } from './format.js';
+import { readAssemblyView } from './assembly-view.js';
 export const views = [
     ['curve', '曲线路径', r => ({ metrics: [['贝塞尔曲线段', r.spec.curves.length], ['折线边数', r.path.edges.length]], columns: ['段', '首控制点', '末控制点'], rows: r.spec.curves.map((p, i) => [i + 1, p[0].join(','), p[3].join(',')]) })],
     ['length', '弧长坐标', r => ({ metrics: [['展开长度', number(r.path.total)]], columns: ['折线边', '距起点', '终止弧长'], rows: r.path.edges.slice(0, 100).map((e, i) => [i + 1, number(e.start), number(e.end)]) })],
@@ -16,4 +17,5 @@ export const views = [
         }],
     ['proof', '布局诊样', r => ({ metrics: [['弧段', r.available.length], ['显示轮廓', r.letters.filter(l => l.lines.length).length]], description: '绿色为可排弧段，灰色包含护边与禁止占用的区间。' })],
     ['svg', 'SVG 清稿', r => { const art = proof(r, { guides: false }); return { art, files: r.letters.some(l => l.lines.length) ? [svgFile('curve-letterpress', art.svg)] : [], description: '清稿仅包含成功排布的可见字形线条。' }; }],
+    ['assembly', '导光条装配', (r, o) => readAssemblyView(r, o)],
 ].map(([id, label, read]) => ({ id, label, read: (r, o = {}) => ({ art: proof(r), metrics: [['字高', r.spec.size]], ...read(r, o) }) }));

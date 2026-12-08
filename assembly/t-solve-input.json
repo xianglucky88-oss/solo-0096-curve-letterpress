@@ -1,0 +1,222 @@
+{
+  "id": "T-BUNDLE",
+  "network": {
+    "kind": "glyph-network",
+    "nodes": [
+      {
+        "id": "N001",
+        "point": [
+          78.087408975,
+          45.265087992
+        ],
+        "degree": 1
+      },
+      {
+        "id": "N002",
+        "point": [
+          86.144155906,
+          39.091650628
+        ],
+        "degree": 3
+      },
+      {
+        "id": "N003",
+        "point": [
+          94.200902837,
+          32.918213264
+        ],
+        "degree": 1
+      },
+      {
+        "id": "N004",
+        "point": [
+          103.782548375,
+          62.110927574
+        ],
+        "degree": 1
+      }
+    ],
+    "edges": [
+      {
+        "id": "E001",
+        "a": "N001",
+        "b": "N002",
+        "length": 10.14999999987237,
+        "geometry": [
+          [
+            78.087408975,
+            45.265087992
+          ],
+          [
+            86.144155906,
+            39.091650628
+          ]
+        ],
+        "refs": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0,
+            "stroke": 0,
+            "part": 0,
+            "rawSegment": "R001"
+          }
+        ]
+      },
+      {
+        "id": "E002",
+        "a": "N002",
+        "b": "N003",
+        "length": 10.149999999872376,
+        "geometry": [
+          [
+            86.144155906,
+            39.091650628
+          ],
+          [
+            94.200902837,
+            32.918213264
+          ]
+        ],
+        "refs": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0,
+            "stroke": 0,
+            "part": 0,
+            "rawSegment": "R001"
+          }
+        ]
+      },
+      {
+        "id": "E003",
+        "a": "N002",
+        "b": "N004",
+        "length": 29.00000000012282,
+        "geometry": [
+          [
+            86.144155906,
+            39.091650628
+          ],
+          [
+            103.782548375,
+            62.110927574
+          ]
+        ],
+        "refs": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0,
+            "stroke": 1,
+            "part": 0,
+            "rawSegment": "R002"
+          }
+        ]
+      }
+    ],
+    "rawSegmentCount": 2,
+    "intersectionCount": 1,
+    "intersections": [
+      {
+        "point": [
+          86.144155906,
+          39.091650628
+        ],
+        "kind": "endpoint",
+        "segments": [
+          "R001",
+          "R002"
+        ],
+        "positions": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0
+          },
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0
+          }
+        ]
+      }
+    ],
+    "overlaps": [],
+    "issues": [],
+    "maxEdges": 60
+  },
+  "workOrder": {
+    "id": "WO-DEMO-T-CURATED",
+    "name": "示例工单：弧面 T 字双条装配",
+    "version": 1,
+    "lossPerUnit": 0.02,
+    "lossModel": "linear",
+    "maxStripLength": 60,
+    "defaultMinBrightness": 80,
+    "requirements": [
+      {
+        "charIndex": 4,
+        "ordinal": 5,
+        "char": "T",
+        "minBrightness": 90
+      }
+    ],
+    "sources": [
+      {
+        "id": "S-T-TOP",
+        "node": "N001",
+        "brightness": 120,
+        "enabled": true,
+        "label": "顶横光源"
+      },
+      {
+        "id": "S-T-STEM",
+        "node": "N004",
+        "brightness": 120,
+        "enabled": true,
+        "label": "竖笔光源"
+      }
+    ],
+    "receivers": [
+      {
+        "id": "R-T-TIP",
+        "node": "N003",
+        "label": "顶横收条端"
+      },
+      {
+        "id": "R-T-JOINT",
+        "node": "N002",
+        "label": "T 接头收条端"
+      }
+    ],
+    "joints": [
+      {
+        "node": "N002",
+        "pairs": [
+          [
+            "E001",
+            "E002"
+          ]
+        ],
+        "allowReverse": true
+      }
+    ]
+  }
+}

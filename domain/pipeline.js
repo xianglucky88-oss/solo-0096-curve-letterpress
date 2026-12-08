@@ -8,5 +8,5 @@ export function arrange(raw) {
     if (path.total < .5)
         throw new Error('曲线太短，无法建立弧长坐标。');
     const available = spans(path.total, spec.margin, spec.blocks), layout = compose(spec.chars, spec.size, spec.tracking, available);
-    return { spec, path, available, layout, letters: layout.placements.map(p => outline(p, path, spec.size, spec.offset)) };
+    return { spec, path, available, layout, letters: layout.placements.map(p => outline(p, path, spec.size, spec.offset)), assembly: raw.assembly ?? raw.workOrder ?? null };
 }

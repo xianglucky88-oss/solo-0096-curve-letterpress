@@ -1,0 +1,159 @@
+{
+  "title": "原完整示例线网审计（原字高、字距、弧线、禁排不变）",
+  "base": {
+    "text": "ARC TYPE / ARC TYPE / ARC TYPE",
+    "fontSize": 29,
+    "tracking": 3,
+    "margin": 17,
+    "offset": 0,
+    "blocks": [
+      [
+        156,
+        213
+      ],
+      [
+        351,
+        397
+      ]
+    ]
+  },
+  "overflow": [
+    "P",
+    "E"
+  ],
+  "skipAtOrdinal": 29,
+  "visibleNonSpaceCharacters": 21,
+  "network": {
+    "nodes": 130,
+    "physicalEdges": 121,
+    "rawStrokeSegments": 88,
+    "intersectionRecords": 82
+  },
+  "crossCharacterIntersections": [
+    {
+      "point": [
+        402.633543616,
+        152.434576621
+      ],
+      "kind": "crossing",
+      "segments": [
+        "R051",
+        "R053"
+      ],
+      "positions": [
+        {
+          "charIndex": 15,
+          "ordinal": 16,
+          "char": "T",
+          "startArc": 435.48,
+          "endArc": 455.78000000000003,
+          "span": 2
+        },
+        {
+          "charIndex": 16,
+          "ordinal": 17,
+          "char": "Y",
+          "startArc": 458.78000000000003,
+          "endArc": 479.08000000000004,
+          "span": 2
+        }
+      ]
+    },
+    {
+      "point": [
+        420.77140961,
+        157.545079264
+      ],
+      "kind": "crossing",
+      "segments": [
+        "R054",
+        "R056"
+      ],
+      "positions": [
+        {
+          "charIndex": 16,
+          "ordinal": 17,
+          "char": "Y",
+          "startArc": 458.78000000000003,
+          "endArc": 479.08000000000004,
+          "span": 2
+        },
+        {
+          "charIndex": 17,
+          "ordinal": 18,
+          "char": "P",
+          "startArc": 482.08000000000004,
+          "endArc": 501.51000000000005,
+          "span": 2
+        }
+      ]
+    },
+    {
+      "point": [
+        439.463756191,
+        162.052241813
+      ],
+      "kind": "crossing",
+      "segments": [
+        "R058",
+        "R063"
+      ],
+      "positions": [
+        {
+          "charIndex": 17,
+          "ordinal": 18,
+          "char": "P",
+          "startArc": 482.08000000000004,
+          "endArc": 501.51000000000005,
+          "span": 2
+        },
+        {
+          "charIndex": 18,
+          "ordinal": 19,
+          "char": "E",
+          "startArc": 504.51000000000005,
+          "endArc": 521.0400000000001,
+          "span": 2
+        }
+      ]
+    },
+    {
+      "point": [
+        439.640573821,
+        164.911228091
+      ],
+      "kind": "crossing",
+      "segments": [
+        "R059",
+        "R063"
+      ],
+      "positions": [
+        {
+          "charIndex": 17,
+          "ordinal": 18,
+          "char": "P",
+          "startArc": 482.08000000000004,
+          "endArc": 501.51000000000005,
+          "span": 2
+        },
+        {
+          "charIndex": 18,
+          "ordinal": 19,
+          "char": "E",
+          "startArc": 504.51000000000005,
+          "endArc": 521.0400000000001,
+          "span": 2
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "code": "EDGE_LIMIT",
+      "message": "非空格字线网分边后为 121 条，超过工单上限 60 条。",
+      "count": 121,
+      "limit": 60
+    }
+  ],
+  "conclusion": "完整重复示例分边后超过 60 条；按上限退回或拆成不超过 60 条的工单，原弧排与溢字结果不变。"
+}

@@ -18,3 +18,6 @@
 | 单字定位 | 选中字符、核查实际线段命中 | 显示命中字序并高亮所选轮廓 | 无可见字形时保持无命中 | `node tools/check.js hit` |
 | 布局诊样 | 查看中心线、可用区间和轮廓 | 诊样可看被排字实际使用的轨道 | 无字可排时仍可查看路径诊样 | `node tools/check.js proof` |
 | SVG 清稿 | 切换清稿、下载 SVG | 保留可见字符笔划和视框 | 无可见轮廓时不提供清稿下载 | `node tools/check.js svg` |
+| 导光条装配 | 读取 assembly 工单、拆看单根、逐边溯字 | 线网分边、最优条序、亮度与实装复核/SVG/JSON | 近线不接、重叠标字位退回、超 60 边拒绝、无可行覆盖或亮度不足 | `node tools/check.js assembly` |
+
+导光条装配的工单字段、优化字典序、实际登记、签署和撤签流程见 [ASSEMBLY.md](ASSEMBLY.md)。`npm run check` 会在十个浏览器工作流检查后运行 `tools/assembly-check.js` 的装配断言；`npm run assembly:demo` 生成 `assembly/` 示例产物。

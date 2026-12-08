@@ -1,0 +1,39 @@
+{
+  "id": "ACT-PLAN-WO-DEMO-T-CURATED",
+  "schema": "light-guide-actual-installation/v1",
+  "workOrderId": "WO-DEMO-T-CURATED",
+  "registeredAt": null,
+  "sources": [
+    {
+      "id": "S-T-TOP",
+      "node": "N001",
+      "brightness": 120,
+      "enabled": true
+    },
+    {
+      "id": "S-T-STEM",
+      "node": "N004",
+      "brightness": 120,
+      "enabled": true
+    }
+  ],
+  "routes": [
+    {
+      "id": "STRIP-01",
+      "sourceId": "S-T-TOP",
+      "receiverId": "R-T-TIP",
+      "directedEdges": [
+        "E001+",
+        "E002+"
+      ]
+    },
+    {
+      "id": "STRIP-02",
+      "sourceId": "S-T-STEM",
+      "receiverId": "R-T-JOINT",
+      "directedEdges": [
+        "E003-"
+      ]
+    }
+  ]
+}

@@ -153,6 +153,58 @@
     {
       "id": "ui/session",
       "file": "ui/session.js"
+    },
+    {
+      "id": "domain/assembly-error",
+      "file": "domain/assembly-error.js"
+    },
+    {
+      "id": "domain/assembly-light",
+      "file": "domain/assembly-light.js"
+    },
+    {
+      "id": "domain/assembly-workorder",
+      "file": "domain/assembly-workorder.js"
+    },
+    {
+      "id": "domain/wire-network",
+      "file": "domain/wire-network.js"
+    },
+    {
+      "id": "domain/assembly-solve",
+      "file": "domain/assembly-solve.js"
+    },
+    {
+      "id": "domain/assembly-verify",
+      "file": "domain/assembly-verify.js"
+    },
+    {
+      "id": "domain/assembly-svg",
+      "file": "domain/assembly-svg.js"
+    },
+    {
+      "id": "domain/assembly-example",
+      "file": "domain/assembly-example.js"
+    },
+    {
+      "id": "domain/assembly",
+      "file": "domain/assembly.js"
+    },
+    {
+      "id": "domain/assembly-view",
+      "file": "domain/assembly-view.js"
+    },
+    {
+      "id": "tools/assembly-check",
+      "file": "tools/assembly-check.js"
+    },
+    {
+      "id": "tools/assembly",
+      "file": "tools/assembly.js"
+    },
+    {
+      "id": "ui/controls",
+      "file": "ui/controls.js"
     }
   ],
   "workflows": [
@@ -334,6 +386,30 @@
         "domain/bounds",
         "domain/format",
         "domain/views"
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "导光条装配",
+      "entry": "浏览器工作流“导光条装配”或 node tools/assembly.js",
+      "steps": [
+        "非空格字线网分边",
+        "工单许可路由与亮度优化",
+        "SVG 拆看和逐边溯字",
+        "实装复核、签署与签后复测"
+      ],
+      "success": "条数最少、暗端最亮、字典序决胜，复核合格可签实际版",
+      "failure": "近线误接、重叠、超 60 边、覆盖不完整、方向/接头/长度违规或亮度不足均退回",
+      "verification": "node tools/check.js assembly",
+      "module_ids": [
+        "domain/wire-network",
+        "domain/assembly-workorder",
+        "domain/assembly-solve",
+        "domain/assembly-light",
+        "domain/assembly-verify",
+        "domain/assembly-svg",
+        "domain/assembly-view",
+        "tools/assembly-check"
       ]
     }
   ],

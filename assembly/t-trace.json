@@ -1,0 +1,580 @@
+{
+  "schema": "light-guide-assembly-trace/v1",
+  "generatedBy": "循弧排字台",
+  "base": {
+    "text": "ARC TYPE / ARC TYPE / ARC TYPE",
+    "fontSize": 29,
+    "tracking": 3,
+    "margin": 17,
+    "offset": 0,
+    "curve": [
+      [
+        [
+          35,
+          150
+        ],
+        [
+          110,
+          6
+        ],
+        [
+          210,
+          8
+        ],
+        [
+          293,
+          108
+        ]
+      ],
+      [
+        [
+          293,
+          108
+        ],
+        [
+          390,
+          224
+        ],
+        [
+          509,
+          210
+        ],
+        [
+          628,
+          61
+        ]
+      ]
+    ],
+    "blocks": [
+      [
+        156,
+        213
+      ],
+      [
+        351,
+        397
+      ]
+    ],
+    "overflow": [
+      "P",
+      "E"
+    ],
+    "skipAt": 28,
+    "placedCount": 28,
+    "visibleCharacterCount": 21
+  },
+  "workOrder": {
+    "id": "WO-DEMO-T-CURATED",
+    "name": "示例工单：弧面 T 字双条装配",
+    "version": 1,
+    "lossPerUnit": 0.02,
+    "lossModel": "linear",
+    "maxStripLength": 60,
+    "defaultMinBrightness": 80,
+    "requirements": [
+      {
+        "charIndex": 4,
+        "ordinal": 5,
+        "char": "T",
+        "minBrightness": 90
+      }
+    ],
+    "sources": [
+      {
+        "id": "S-T-TOP",
+        "node": "N001",
+        "brightness": 120,
+        "enabled": true,
+        "label": "顶横光源"
+      },
+      {
+        "id": "S-T-STEM",
+        "node": "N004",
+        "brightness": 120,
+        "enabled": true,
+        "label": "竖笔光源"
+      }
+    ],
+    "receivers": [
+      {
+        "id": "R-T-TIP",
+        "node": "N003",
+        "label": "顶横收条端"
+      },
+      {
+        "id": "R-T-JOINT",
+        "node": "N002",
+        "label": "T 接头收条端"
+      }
+    ],
+    "joints": [
+      {
+        "node": "N002",
+        "pairs": [
+          [
+            "E001",
+            "E002"
+          ]
+        ],
+        "allowReverse": true
+      }
+    ]
+  },
+  "normalizedWorkOrder": {
+    "id": "WO-DEMO-T-CURATED",
+    "name": "示例工单：弧面 T 字双条装配",
+    "lossPerUnit": 0.02,
+    "lossModel": "linear",
+    "maxStripLength": 60,
+    "sources": [
+      {
+        "id": "S-T-TOP",
+        "node": "N001",
+        "brightness": 120,
+        "enabled": true,
+        "label": "顶横光源"
+      },
+      {
+        "id": "S-T-STEM",
+        "node": "N004",
+        "brightness": 120,
+        "enabled": true,
+        "label": "竖笔光源"
+      }
+    ],
+    "receivers": [
+      {
+        "id": "R-T-TIP",
+        "node": "N003",
+        "label": "顶横收条端"
+      },
+      {
+        "id": "R-T-JOINT",
+        "node": "N002",
+        "label": "T 接头收条端"
+      }
+    ]
+  },
+  "network": {
+    "nodeCount": 4,
+    "edgeCount": 3,
+    "nodes": [
+      {
+        "id": "N001",
+        "point": [
+          78.087408975,
+          45.265087992
+        ],
+        "degree": 1
+      },
+      {
+        "id": "N002",
+        "point": [
+          86.144155906,
+          39.091650628
+        ],
+        "degree": 3
+      },
+      {
+        "id": "N003",
+        "point": [
+          94.200902837,
+          32.918213264
+        ],
+        "degree": 1
+      },
+      {
+        "id": "N004",
+        "point": [
+          103.782548375,
+          62.110927574
+        ],
+        "degree": 1
+      }
+    ],
+    "edges": [
+      {
+        "id": "E001",
+        "a": "N001",
+        "b": "N002",
+        "length": 10.14999999987237,
+        "geometry": [
+          [
+            78.087408975,
+            45.265087992
+          ],
+          [
+            86.144155906,
+            39.091650628
+          ]
+        ],
+        "refs": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0,
+            "stroke": 0,
+            "part": 0,
+            "rawSegment": "R001"
+          }
+        ]
+      },
+      {
+        "id": "E002",
+        "a": "N002",
+        "b": "N003",
+        "length": 10.149999999872376,
+        "geometry": [
+          [
+            86.144155906,
+            39.091650628
+          ],
+          [
+            94.200902837,
+            32.918213264
+          ]
+        ],
+        "refs": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0,
+            "stroke": 0,
+            "part": 0,
+            "rawSegment": "R001"
+          }
+        ]
+      },
+      {
+        "id": "E003",
+        "a": "N002",
+        "b": "N004",
+        "length": 29.00000000012282,
+        "geometry": [
+          [
+            86.144155906,
+            39.091650628
+          ],
+          [
+            103.782548375,
+            62.110927574
+          ]
+        ],
+        "refs": [
+          {
+            "charIndex": 4,
+            "ordinal": 5,
+            "char": "T",
+            "startArc": 102.37,
+            "endArc": 122.67,
+            "span": 0,
+            "stroke": 1,
+            "part": 0,
+            "rawSegment": "R002"
+          }
+        ]
+      }
+    ]
+  },
+  "objective": {
+    "stripCount": 2,
+    "minEndBrightness": 119.42,
+    "tieSequence": [
+      "E001+>E002+",
+      "E003-"
+    ]
+  },
+  "strips": [
+    {
+      "stripId": "STRIP-01",
+      "sourceId": "S-T-TOP",
+      "sourceNode": "N001",
+      "sourceBrightness": 120,
+      "receiverId": "R-T-TIP",
+      "receiverNode": "N003",
+      "directedEdges": [
+        "E001+",
+        "E002+"
+      ],
+      "length": 20.299999999744745,
+      "endBrightness": 119.59400000000511,
+      "characterTrace": [
+        {
+          "charIndex": 4,
+          "ordinal": 5,
+          "char": "T",
+          "edgeIds": [
+            "E001",
+            "E002"
+          ]
+        }
+      ],
+      "brightnessProfile": [
+        {
+          "edgeId": "E001",
+          "direction": "+",
+          "distanceEnd": 10.14999999987237,
+          "brightnessEnd": 119.79700000000255,
+          "requiredBrightness": 90
+        },
+        {
+          "edgeId": "E002",
+          "direction": "+",
+          "distanceEnd": 20.299999999744745,
+          "brightnessEnd": 119.59400000000511,
+          "requiredBrightness": 90
+        }
+      ]
+    },
+    {
+      "stripId": "STRIP-02",
+      "sourceId": "S-T-STEM",
+      "sourceNode": "N004",
+      "sourceBrightness": 120,
+      "receiverId": "R-T-JOINT",
+      "receiverNode": "N002",
+      "directedEdges": [
+        "E003-"
+      ],
+      "length": 29.00000000012282,
+      "endBrightness": 119.41999999999754,
+      "characterTrace": [
+        {
+          "charIndex": 4,
+          "ordinal": 5,
+          "char": "T",
+          "edgeIds": [
+            "E003"
+          ]
+        }
+      ],
+      "brightnessProfile": [
+        {
+          "edgeId": "E003",
+          "direction": "-",
+          "distanceEnd": 29.00000000012282,
+          "brightnessEnd": 119.41999999999754,
+          "requiredBrightness": 90
+        }
+      ]
+    }
+  ],
+  "actual": {
+    "id": "ACT-PLAN-WO-DEMO-T-CURATED",
+    "schema": "light-guide-actual-installation/v1",
+    "workOrderId": "WO-DEMO-T-CURATED",
+    "registeredAt": null,
+    "sources": [
+      {
+        "id": "S-T-TOP",
+        "node": "N001",
+        "brightness": 120,
+        "enabled": true
+      },
+      {
+        "id": "S-T-STEM",
+        "node": "N004",
+        "brightness": 120,
+        "enabled": true
+      }
+    ],
+    "routes": [
+      {
+        "id": "STRIP-01",
+        "sourceId": "S-T-TOP",
+        "receiverId": "R-T-TIP",
+        "directedEdges": [
+          "E001+",
+          "E002+"
+        ]
+      },
+      {
+        "id": "STRIP-02",
+        "sourceId": "S-T-STEM",
+        "receiverId": "R-T-JOINT",
+        "directedEdges": [
+          "E003-"
+        ]
+      }
+    ]
+  },
+  "verification": {
+    "passed": true,
+    "status": "PASS",
+    "summary": {
+      "routeCount": 2,
+      "edgeCount": 3,
+      "laidEdgeOccurrences": 3,
+      "errorCount": 0,
+      "totalLength": 49.299999999867566,
+      "minEndBrightness": 119.41999999999754,
+      "failingSegmentCount": 0
+    },
+    "issues": [],
+    "routes": [
+      {
+        "routeId": "STRIP-01",
+        "sourceId": "S-T-TOP",
+        "receiverId": "R-T-TIP",
+        "tokens": [
+          "E001+",
+          "E002+"
+        ],
+        "length": 20.299999999744745,
+        "nodeSequence": [
+          "N001",
+          "N002",
+          "N003"
+        ],
+        "profile": [
+          {
+            "edgeId": "E001",
+            "direction": "+",
+            "token": "E001+",
+            "distanceStart": 0,
+            "distanceEnd": 10.14999999987237,
+            "brightnessStart": 120,
+            "brightnessEnd": 119.79700000000255,
+            "required": 90,
+            "ok": true
+          },
+          {
+            "edgeId": "E002",
+            "direction": "+",
+            "token": "E002+",
+            "distanceStart": 10.14999999987237,
+            "distanceEnd": 20.299999999744745,
+            "brightnessStart": 119.79700000000255,
+            "brightnessEnd": 119.59400000000511,
+            "required": 90,
+            "ok": true
+          }
+        ],
+        "issues": []
+      },
+      {
+        "routeId": "STRIP-02",
+        "sourceId": "S-T-STEM",
+        "receiverId": "R-T-JOINT",
+        "tokens": [
+          "E003-"
+        ],
+        "length": 29.00000000012282,
+        "nodeSequence": [
+          "N004",
+          "N002"
+        ],
+        "profile": [
+          {
+            "edgeId": "E003",
+            "direction": "-",
+            "token": "E003-",
+            "distanceStart": 0,
+            "distanceEnd": 29.00000000012282,
+            "brightnessStart": 120,
+            "brightnessEnd": 119.41999999999754,
+            "required": 90,
+            "ok": true
+          }
+        ],
+        "issues": []
+      }
+    ],
+    "failingSegments": [],
+    "sourceRegistry": [
+      {
+        "id": "S-T-TOP",
+        "node": "N001",
+        "brightness": 120,
+        "enabled": true,
+        "label": "S-T-TOP",
+        "replacement": null
+      },
+      {
+        "id": "S-T-STEM",
+        "node": "N004",
+        "brightness": 120,
+        "enabled": true,
+        "label": "S-T-STEM",
+        "replacement": null
+      }
+    ]
+  },
+  "edgeTrace": {
+    "E001": {
+      "geometry": [
+        [
+          78.087408975,
+          45.265087992
+        ],
+        [
+          86.144155906,
+          39.091650628
+        ]
+      ],
+      "length": 10.14999999987237,
+      "characters": [
+        {
+          "ordinal": 5,
+          "charIndex": 4,
+          "char": "T"
+        }
+      ],
+      "stripId": "STRIP-01",
+      "direction": "+",
+      "routeId": "STRIP-01"
+    },
+    "E002": {
+      "geometry": [
+        [
+          86.144155906,
+          39.091650628
+        ],
+        [
+          94.200902837,
+          32.918213264
+        ]
+      ],
+      "length": 10.149999999872376,
+      "characters": [
+        {
+          "ordinal": 5,
+          "charIndex": 4,
+          "char": "T"
+        }
+      ],
+      "stripId": "STRIP-01",
+      "direction": "+",
+      "routeId": "STRIP-01"
+    },
+    "E003": {
+      "geometry": [
+        [
+          86.144155906,
+          39.091650628
+        ],
+        [
+          103.782548375,
+          62.110927574
+        ]
+      ],
+      "length": 29.00000000012282,
+      "characters": [
+        {
+          "ordinal": 5,
+          "charIndex": 4,
+          "char": "T"
+        }
+      ],
+      "stripId": "STRIP-02",
+      "direction": "-",
+      "routeId": "STRIP-02"
+    }
+  }
+}

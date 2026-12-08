@@ -1,0 +1,57 @@
+{
+  "id": "WO-DEMO-T-CURATED",
+  "name": "示例工单：弧面 T 字双条装配",
+  "version": 1,
+  "lossPerUnit": 0.02,
+  "lossModel": "linear",
+  "maxStripLength": 60,
+  "defaultMinBrightness": 80,
+  "requirements": [
+    {
+      "charIndex": 4,
+      "ordinal": 5,
+      "char": "T",
+      "minBrightness": 90
+    }
+  ],
+  "sources": [
+    {
+      "id": "S-T-TOP",
+      "node": "N001",
+      "brightness": 120,
+      "enabled": true,
+      "label": "顶横光源"
+    },
+    {
+      "id": "S-T-STEM",
+      "node": "N004",
+      "brightness": 120,
+      "enabled": true,
+      "label": "竖笔光源"
+    }
+  ],
+  "receivers": [
+    {
+      "id": "R-T-TIP",
+      "node": "N003",
+      "label": "顶横收条端"
+    },
+    {
+      "id": "R-T-JOINT",
+      "node": "N002",
+      "label": "T 接头收条端"
+    }
+  ],
+  "joints": [
+    {
+      "node": "N002",
+      "pairs": [
+        [
+          "E001",
+          "E002"
+        ]
+      ],
+      "allowReverse": true
+    }
+  ]
+}

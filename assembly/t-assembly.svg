@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20.09 -25.08 439.70 184.00" role="img" aria-label="推荐装配 · 2 根导光条"><rect x="20.087408975000002" y="-25.081786735999998" width="439.6951394" height="184" fill="#fbfaf7"/><text x="36.087408975" y="2.918213264000002" font-size="19" font-weight="700" fill="#202431">推荐装配 · 2 根导光条</text><text x="36.087408975" y="22.918213264000002" font-size="12" fill="#5b5866">最少条数优先；最暗末端亮度 119.42；有向序列字典序决胜</text><g id="wire-network"><line x1="78.09" y1="45.27" x2="86.14" y2="39.09" stroke="#d2cedb" stroke-width="1.7" stroke-linecap="round"/><line x1="86.14" y1="39.09" x2="94.20" y2="32.92" stroke="#d2cedb" stroke-width="1.7" stroke-linecap="round"/><line x1="86.14" y1="39.09" x2="103.78" y2="62.11" stroke="#d2cedb" stroke-width="1.7" stroke-linecap="round"/><circle cx="78.09" cy="45.27" r="1.7" fill="#b8b3c4"/><circle cx="86.14" cy="39.09" r="2.8" fill="#8f89a0"/><circle cx="94.20" cy="32.92" r="1.7" fill="#b8b3c4"/><circle cx="103.78" cy="62.11" r="1.7" fill="#b8b3c4"/></g><g id="STRIP-01" data-strip="STRIP-01" opacity="0.96" stroke-linecap="round" stroke-linejoin="round"><title>STRIP-01
+光源 S-T-TOP → 收条端 R-T-TIP
+有向边序列：E001+ E002+
+逐边溯字：#5 T
+长度 20.30，末端亮度 119.59</title><desc>STRIP-01
+光源 S-T-TOP → 收条端 R-T-TIP
+有向边序列：E001+ E002+
+逐边溯字：#5 T
+长度 20.30，末端亮度 119.59</desc><line x1="78.09" y1="45.27" x2="86.14" y2="39.09" stroke="#2563eb" stroke-width="4.2"/><polygon points="83.08,41.44 81.61,44.11 80.12,42.16" fill="#2563eb" opacity="0.95"/><line x1="86.14" y1="39.09" x2="94.20" y2="32.92" stroke="#2563eb" stroke-width="4.2"/><polygon points="91.14,35.26 89.67,37.94 88.18,35.99" fill="#2563eb" opacity="0.95"/><circle cx="90.17" cy="36.00" r="10" fill="#2563eb" stroke="#ffffff" stroke-width="2"/><text x="90.17" y="40.00" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1</text></g><g id="STRIP-02" data-strip="STRIP-02" opacity="0.96" stroke-linecap="round" stroke-linejoin="round"><title>STRIP-02
+光源 S-T-STEM → 收条端 R-T-JOINT
+有向边序列：E003-
+逐边溯字：#5 T
+长度 29.00，末端亮度 119.42</title><desc>STRIP-02
+光源 S-T-STEM → 收条端 R-T-JOINT
+有向边序列：E003-
+逐边溯字：#5 T
+长度 29.00，末端亮度 119.42</desc><line x1="103.78" y1="62.11" x2="86.14" y2="39.09" stroke="#0d9488" stroke-width="4.2"/><polygon points="92.85,47.84 100.48,52.04 94.91,56.30" fill="#0d9488" opacity="0.95"/><circle cx="94.96" cy="50.60" r="10" fill="#0d9488" stroke="#ffffff" stroke-width="2"/><text x="94.96" y="54.60" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">2</text></g><g opacity="1"><circle cx="78.09" cy="45.27" r="6.5" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
+            <text x="87.09" y="37.27" font-size="11" font-weight="700" fill="#14532d">S-T-TOP · 120</text>
+            <title>光源 S-T-TOP @ N001</title></g><g opacity="1"><circle cx="103.78" cy="62.11" r="6.5" fill="#16a34a" stroke="#ffffff" stroke-width="2"/>
+            <text x="112.78" y="54.11" font-size="11" font-weight="700" fill="#14532d">S-T-STEM · 120</text>
+            <title>光源 S-T-STEM @ N004</title></g><g opacity="1"><rect x="88.70" y="27.42" width="11" height="11" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+        <text x="103.20" y="36.92" font-size="11" font-weight="700" fill="#1e3a8a">R-T-TIP</text>
+        <title>许可收条端 R-T-TIP @ N003</title></g><g opacity="1"><rect x="80.64" y="33.59" width="11" height="11" rx="2" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+        <text x="95.14" y="43.09" font-size="11" font-weight="700" fill="#1e3a8a">R-T-JOINT</text>
+        <title>许可收条端 R-T-JOINT @ N002</title></g><g id="legend"><rect x="169.78254837500003" y="-7.081786735999998" width="250" height="148" rx="10" fill="#ffffff" stroke="#dedbe6"/><text x="179.78254837500003" y="16.918213264000002" font-size="13" font-weight="700" fill="#202431">导光条（按优化次序）</text><line x1="179.78254837500003" y1="36.918213264" x2="207.78254837500003" y2="36.918213264" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/><text x="215.78254837500003" y="40.918213264" font-size="11.5" fill="#303446">STRIP-01 S-T-TOP→R-T-TIP 20.3 · 暗端119.6</text><line x1="179.78254837500003" y1="60.918213264" x2="207.78254837500003" y2="60.918213264" stroke="#0d9488" stroke-width="5" stroke-linecap="round"/><text x="215.78254837500003" y="64.918213264" font-size="11.5" fill="#303446">STRIP-02 S-T-STEM→R-T-JOINT 29.0 · 暗端119.4</text><circle cx="184.78254837500003" cy="98.918213264" r="5" fill="#16a34a"/><text x="197.78254837500003" y="102.918213264" font-size="11" fill="#303446">许可光源端</text><rect x="179.78254837500003" y="110.918213264" width="10" height="10" rx="2" fill="#2563eb"/><text x="197.78254837500003" y="120.918213264" font-size="11" fill="#303446">许可收条端</text></g></svg>
