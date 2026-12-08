@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>双向双行循弧刻字台</title><link rel="stylesheet" href="./screen.css"><style>
+#tl-proof{display:grid;align-items:center;min-height:250px;background:var(--chart);border:1px solid var(--edge);border-radius:8px;padding:16px;min-width:0}
+#tl-proof svg{display:block;max-width:100%;width:100%;height:auto;margin:auto}
+#tl-notice{min-height:1.4em;color:var(--muted)}
+#tl-records{background:var(--surface);border:1px solid var(--edge);border-radius:8px;padding:16px;margin-top:16px;overflow:auto}
+#tl-records h2{font-size:1.15rem;margin:18px 0 8px}#tl-records h2:first-child{margin-top:0}
+#tl-records table{font-size:.86rem}
+#tl-exports{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin-top:14px}
+a{color:var(--accent)}
+</style></head>
+<body><header><h1>双向双行循弧刻字台</h1><p>两条开放曲线、正读/反读候选站位合选；圆头笔迹按给定正直径成稿，两行同图纸验外缘净空，输出校样与闭合轮廓机器稿。<a href="./index.html">← 返回单行排字台</a></p></header><main>
+ <section id="controls" aria-label="操作">
+   <label>打开素材 <input id="tl-file" type="file" accept=".json,application/json"></label>
+   <button id="tl-reset" type="button">载入示例</button>
+ </section>
+ <p id="tl-notice" role="status"></p>
+ <section id="workspace"><div id="tl-proof"></div><aside><h2 id="tl-title">双行求解结果</h2><dl id="tl-metrics"></dl><p id="tl-description"></p><section id="tl-exports" aria-label="下载"></section></aside></section>
+ <div id="tl-records"></div>
+ <details open><summary>素材 JSON（可编辑后应用；字段见 data/twoline-instance.json 与 tools/check-twoline.js）</summary><label for="tl-source">两行 lines：curve / direction(forward|reverse) / text / fontSize / tracking / margin / offset / blocks(图纸弧长) / stations(图纸坐标候选中心)；顶层 diameter 与 clearance。</label><textarea id="tl-source" rows="14" spellcheck="false"></textarea><button id="tl-apply" type="button">应用素材并求解</button></details>
+</main><script type="module" src="./ui/twoline-app.js"></script></body></html>

@@ -21,3 +21,15 @@ npm start
 - `domain/` 负责领域运算和领域结果，`ui/` 负责页面交互及展示，`tools/` 用于构建、本地静态服务和生产工作流检查。
 
 `npm run check` 使用仓库自带素材运行全部工作流。独立测试套件留待后续维护。单项检查命令和输入边界见 [PROJECT_SPEC.md](PROJECT_SPEC.md)。
+
+## 双向双行循弧刻字（新增）
+
+在单行排字台之外，`docs/twoline.md` 记录了题面「循弧排字加双向双行刻字」的完整实现：两行各给开放连续曲线、阅读方向、原字高字距、护边禁排与图纸方向候选中心（每行限 12 字符、24 站位）；正读弧长递增、反读弧长递减且字形/基线偏移随阅读切向与法线，禁排仍用图纸弧长；圆头笔迹用给定正直径，两行按同图纸笔画外缘验净空（可等于下限）；空格按原宽占位且无刀痕；两行合选、按第一行再第二行各自阅读次序逐位择早，无解扣清稿。
+
+```sh
+npm run check:twoline     # 12 组规则与产物自检
+npm run twoline           # 生成 out/twoline/ 校样（proof.svg/proof.md）与机器稿（machine.svg/machine.json/machine-job-union.svg）
+npm run build && npm start   # 浏览器打开 http://127.0.0.1:4173/twoline.html
+```
+
+示例素材为 `data/twoline-instance.json`（`npm run twoline:fixture` 可重建）：L1 正读 `ARC TYPE SET` 触达 12 字符/24 站位上限并跳过禁排段，L2 反读 `CUT LINE` 因净空规则把末字 E 从最早站位 S15 改择 S14。机器稿交付每字笔迹并成的闭合外轮廓与内孔，重叠处只保留一条并集边界、不重复切。

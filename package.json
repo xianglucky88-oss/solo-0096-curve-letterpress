@@ -6,7 +6,10 @@
   "scripts": {
     "build": "node tools/build.js",
     "start": "node tools/serve.js",
-    "check": "node tools/check.js"
+    "check": "node tools/check.js",
+    "twoline:fixture": "node tools/make-twoline-fixture.js",
+    "twoline": "node tools/twoline.js",
+    "check:twoline": "node tools/check-twoline.js"
   },
   "engines": {
     "node": ">=20"
